@@ -1,0 +1,49 @@
+{
+  "name": "HANSAMAL-MD",
+  "version": "1.0.0",
+  "description": "HANSAMAL-MD-BETA-BOT MINI WhatsApp Bot with Multi-Number Support",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@adiwajshing/keyed-db": "latest",
+    "@ffmpeg-installer/ffmpeg": "latest",
+    "@microlink/mql": "^0.7.9",
+    "@mrhansamala/cf-bypass": "latest",
+    "@octokit/rest": "^20.0.2",
+    "@pontalabs/baileys": "1.2.7",
+    "@supabase/supabase-js": "^2.106.1",
+    "axios": "^1.18.0",
+    "body-parser": "^1.20.3",
+    "cheerio": "1.1.0",
+    "dotenv": "17.4.2",
+    "express": "^4.18.2",
+    "file-type": "^22.0.2",
+    "fluent-ffmpeg": "^2.1.2",
+    "fs-extra": "^11.2.0",
+    "gifted-btns": "latest",
+    "jimp": "^1.6.1",
+    "link-preview-js": "^3.0.0",
+    "moment-timezone": "^0.6.0",
+    "node-fetch": "^2.7.0",
+    "pino": "^9.6",
+    "pm2": "^7.0.3",
+    "ruhend-scraper": "latest",
+    "sharp": "*",
+    "ws": "^8.18.0",
+    "ytsearch-venom": "latest"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "multi-device",
+    "baileys"
+  ],
+  "author": "IMALKA HANSAMAL",
+  "license": "MIT"
+}
